@@ -7,6 +7,7 @@ Selected verified certifications, internship completion, and hackathon certifica
 | Certificate | Issuer | Date | PDF |
 | --- | --- | --- | --- |
 | AWS Certified Solutions Architect - Associate | Amazon Web Services | Oct 2026 | [View PDF](./AWS_Solutions_Architect_Associate.pdf) |
+| AWS Certified Cloud Practitioner | Amazon Web Services | Jun 2026 | [View PDF](./AWS_Cloud_Practitioner.pdf) |
 | Certified Implementation Specialist - Data Foundations (CIS-DF) | ServiceNow | Jul 2026 | [View PDF](./ServiceNow_CIS_Data_Foundations.pdf) |
 | AI Training Intern (Paid Internship) | MidCentury Labs, Inc. | Jul 2026 | [View PDF](./MidCentury_Labs_Internship_Certificate.pdf) |
 | Data Analytics Job Simulation | Deloitte (via Forage) | Nov 2025 | [View PDF](./Deloitte_Data_Analytics_Job_Simulation.pdf) |
